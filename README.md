@@ -1,6 +1,9 @@
 # AI Interview Simulator (MERN + Gemini AI)
 
 A premium, AI-powered interview simulation platform that helps candidates prepare for technical roles by generating tailored questions and providing instant feedback.
+<img width="1893" height="906" alt="image" src="https://github.com/user-attachments/assets/acbf2736-5e49-4ac9-aa4c-7bcdc555fbe2" />
+
+<img width="1886" height="902" alt="image" src="https://github.com/user-attachments/assets/97c3b395-4363-4a4d-a8ce-df594d3ec1be" />
 
 ## 🚀 Features
 
